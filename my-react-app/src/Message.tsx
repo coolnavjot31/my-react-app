@@ -8,7 +8,7 @@ export const First_Name = "Navjot";
 const message = () => {
   return (
     <div>
-      <h1>Welcome to React</h1>
+      <h1>Welcome to React js</h1>
     </div>
   )
 
