@@ -3,7 +3,7 @@ export function GetMessage() {
     return ("From Message");
 }
 
-export const First_Name = "Navjot";
+export const First_Name = "Navjot Singh";
  
 const message = () => {
   return (
